@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auracinematics - Nilesh Garasiya | @aura_cinematics__</title>
+    <meta name="description" content="Auracinematics by Nilesh Garasiya - Professional Wedding Photographer & Cinematic Videographer | @aura_cinematics__">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Poppins', sans-serif; line-height: 1.6; color: #333; overflow-x: hidden; 
+        }
+
+        /* Cinematic Gradient Background */
+        body { 
+            background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+        }
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Header */
+        header {
+            position: fixed; width: 100%; background: rgba(0,0,0,0.95); backdrop-filter: blur(20px); 
+            z-index: 1000; transition: all 0.3s; box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+        }
+        nav { 
+            display: flex; justify-content: space-between; align-items: center; 
+            padding: 1.2rem 5%; max-width: 1400px; margin: 0 auto; 
+        }
+        .logo-container {
+            display: flex; align-items: center; gap: 1rem; cursor: pointer;
+        }
+        .insta-logo {
+            width: 55px; height: 55px; border-radius: 15px; 
+            background: url('https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=200&h=200&fit=crop&crop=face') center/cover;
+            border: 3px solid #ff6b6b; box-shadow: 0 10px 30px rgba(255,107,107,0.6);
+            transition: all 0.3s;
+        }
+        .insta-logo:hover {
+            transform: scale(1.1) rotate(5deg); box-shadow: 0 15px 40px rgba(255,107,107,0.8);
+        }
+        .logo-text {
+            font-size: 2.2rem; font-weight: 800; background: linear-gradient(45deg, #ff6b6b, #feca57, #4ecdc4);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            font-family: 'Dancing Script', cursive;
+        }
+        .nav-links { display: flex; list-style: none; gap: 2rem; align-items: center; }
+        .nav-links a { 
+            color: #fff; text-decoration: none; font-weight: 600; padding: 0.8rem 1.5rem;
+            border-radius: 25px; transition: all 0.3s; position: relative;
+        }
+        .nav-links a:hover { background: rgba(255,107,107,0.2); color: #ff6b6b; transform: translateY(-2px); }
+        .insta-link {
+            background: linear-gradient(45deg, #ff6b6b, #feca57); color: white !important; padding: 0.8rem 2rem !important;
+            border-radius: 30px; font-weight: 700; box-shadow: 0 5px 20px rgba(255,107,107,0.4);
+        }
+        .insta-link:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(255,107,107,0.6); }
+        .contact-header {
+            background: linear-gradient(45deg, #25D366, #128C7E); color: white; padding: 0.8rem 2rem;
+            border-radius: 30px; font-weight: 700; box-shadow: 0 8px 25px rgba(37,211,102,0.4);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; 
+            text-align: center; color: white; padding: 0 5%; position: relative;
+        }
+        .hero h1 {
+            font-size: 6rem; font-weight: 900; margin-bottom: 1rem; letter-spacing: 3px;
+            background: linear-gradient(45deg, #fff, #feca57, #ff6b6b);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            font-family: 'Dancing Script', cursive; text-shadow: 0 0 50px rgba(255,255,255,0.5);
+            animation: glowText 2s ease-in-out infinite alternate;
+        }
+        @keyframes glowText {
+            from { filter: drop-shadow(0 0 20px #fff); }
+            to { filter: drop-shadow(0 0 40px #feca57); }
+        }
+        .hero-subtitle { 
+            font-size: 1.8rem; margin-bottom: 3rem; max-width: 800px; opacity: 0.95;
+            background: rgba(255,255,255,0.9); -webkit-background-clip: text; background-clip: text;
+        }
+        .profile-card {
+            background: rgba(255,255,255,0.15); backdrop-filter: blur(30px); border: 1px solid rgba(255,255,255,0.3);
+            padding: 3rem 4rem; border-radius: 30px; margin: 3rem 0; max-width: 700px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.4); position: relative; overflow: hidden;
+        }
+        .profile-card::before {
+            content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.1), transparent);
+            transform: rotate(45deg); transition: all 0.6s;
+        }
+        .profile-card:hover::before { animation: shine 1.5s infinite; }
+        @keyframes shine {
+            0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+        }
+        .nilesh-name { 
+            font-size: 3.2rem; font-weight: 900; background: linear-gradient(45deg, #feca57, #fff);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 1rem;
+        }
+        .insta-handle { 
+            font-size: 1.6rem; color: #ff6b6b; font-weight: 700; margin-bottom: 2rem;
+            display: flex; align-items: center; justify-content: center; gap: 1rem;
+        }
+        .contact-grid { 
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; 
+        }
+        .contact-item { 
+            display: flex; align-items: center; gap: 1rem; background: rgba(255,255,255,0.2);
+            padding: 1.5rem 2rem; border-radius: 20px; transition: all 0.4s; font-weight: 700; font-size: 1.2rem;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+        .contact-item:hover { 
+            background: rgba(255,107,107,0.3); transform: translateY(-8px) scale(1.05);
+            box-shadow: 0 20px 40px rgba(255,107,107,0.4);
+        }
+        .contact-icon { font-size: 2rem; }
+
+        /* CTA Buttons */
+        .cta-buttons { display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; margin-top: 3rem; }
+        .cta-button {
+            padding: 1.5rem 3.5rem; font-size: 1.2rem; font-weight: 800; border-radius: 50px;
+            text-decoration: none; transition: all 0.4s; position: relative; overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+        .whatsapp-btn {
+            background: linear-gradient(45deg, #25D366, #128C7E); color: white;
+        }
+        .portfolio-btn {
+            background: linear-gradient(45deg, #ff6b6b, #feca57); color: white;
+        }
+        .insta-btn {
+            background: linear-gradient(45deg, #feca57, #ff9ff3); color: #333; font-weight: 800;
+        }
+        .cta-button:hover {
+            transform: translateY(-10px); box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+        }
+
+        /* Portfolio */
+        .portfolio { padding: 140px 5% 100px; background: rgba(255,255,255,0.95); }
+        .portfolio h2 {
+            font-size: 4.5rem; text-align: center; margin-bottom: 6rem; font-weight: 900;
+            background: linear-gradient(45deg, #ff6b6b, #feca57, #4ecdc4, #ff9ff3);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+        }
+        .portfolio-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 3.5rem;
+        }
+        .portfolio-item {
+            height: 500px; border-radius: 30px; overflow: hidden; position: relative;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            box-shadow: 0 30px 80px rgba(0,0,0,0.3); transition: all 0.6s; cursor: pointer;
+        }
+        .portfolio-item:hover { 
+            transform: translateY(-25px) scale(1.04); box-shadow: 0 50px 120px rgba(0,0,0,0.4); 
+        }
+        .portfolio-overlay {
+            position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(135deg, rgba(255,107,107,0.98), rgba(254,202,87,0.95));
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            color: white; opacity: 0; transition: all 0.6s; padding: 3rem; text-align: center;
+        }
+        .portfolio-item:hover .portfolio-overlay { opacity: 1; }
+        .portfolio-title { font-size: 2.8rem; font-weight: 900; margin-bottom: 1.5rem; }
+        .portfolio-price { font-size: 2.5rem; font-weight: 900; margin: 1rem 0; }
+        .portfolio-stats { display: flex; gap: 2.5rem; font-size: 1.3rem; font-weight: 700; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links { position: fixed; left: -100%; top: 80px; flex-direction: column; background: rgba(0,0,0,0.98); width: 100%; padding: 3rem 0; }
+            .nav-links.active { left: 0; }
+            .hamburger { display: flex; flex-direction: column; cursor: pointer; }
+            .hamburger span { width: 30px; height: 4px; background: white; margin: 4px 0; transition: 0.3s; }
+            .hero h1 { font-size: 4rem; }
+            .cta-buttons { flex-direction: column; align-items: center; gap: 1.5rem; }
+            .portfolio-grid { grid-template-columns: 1fr; gap: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo-container" onclick="window.open('https://www.instagram.com/aura_cinematics__', '_blank')">
+                <div class="insta-logo"></div>
+                <div class="logo-text">Auracinematics</div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="https://www.instagram.com/aura_cinematics__?igsh=MTU0eHFjc2R4eXltdA==" class="insta-link" target="_blank">
+                    📸 Instagram
+                </a></li>
+            </ul>
+            <div class="contact-header">
+                📱 <strong>9511558630</strong>
+            </div>
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div>
+            <h1>AURACINEMATICS</h1>
+            <p class="hero-subtitle">Professional Wedding Cinematic | Pre-Wedding | Couple Shoots by Nilesh Garasiya</p>
+            
+            <div class="profile-card">
+                <div class="nilesh-name">Nilesh Garasiya</div>
+                <div class="insta-handle">
+                    <i class="fab fa-instagram fa-2x" style="color: #ff6b6b;"></i>
+                    <a href="https://www.instagram.com/aura_cinematics__?igsh=MTU0eHFjc2R4eXltdA==" target="_blank">@aura_cinematics__</a>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <div class="contact-icon" style="color: #25D366;">📱</div>
+                        <div><strong>9511558630</strong><br>WhatsApp / Call</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon" style="color: #ff6b6b;">✉️</div>
+                        <div>nbanjara423@gmail.com<br>Quick Reply</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-buttons">
+                <a href="https://wa.me/919511558630?text=Hi%20Nilesh%20from%20Auracinematics%2C%20wedding%2Fpre-wedding%20shoot%20book%20karna%20hai!%20Packages%20batao" 
+                   class="cta-button whatsapp-btn" target="_blank">
+                    🚀 Book on WhatsApp
+                </a>
+                <a href="#portfolio" class="cta-button portfolio-btn">📸 View Real Work</a>
+                <a href="https://www.instagram.com/aura_cinematics__?igsh=MTU0eHFjc2R4eXltdA==" 
+                   class="cta-button insta-btn" target="_blank">
+                    👀 Instagram Reels
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio - Real Couple Shoots -->
+    <section id="portfolio" class="portfolio">
+        <h2>💖 Real Couple Shoots & Wedding Highlights</h2>
+        <div class="portfolio-grid">
+            <div class="portfolio-item" style="background: linear-gradient(135deg, #ff6b6b, #ff8e8e);">
+                <div class="portfolio-overlay">
+                    <div class="portfolio-title">🏰 Royal Wedding Cinematic</div>
+                    <div class="portfolio-price">₹85,000</div>
+                    <p>Complete 2-Day Coverage | 4K Drone Shots | Emotional Film</p>
+                    <div class="portfolio-stats">
+                        <div>🎥 12 Hours</div>
+                        <div>📸 800+ Photos</div>
+                        <div>✨ 4K Film</div>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item" style="background: linear-gradient(135deg, #feca57, #ffd93d);">
+                <div class="portfolio-overlay">
+                    <div class="portfolio-title">🌅 Beach Pre-Wedding</div>
+                    <div class="portfolio-price">₹45,000</div>
+                    <p>Sunset Couple Shoot | Golden Hour | Cinematic Editing</p>
+                    <div class="portfolio-stats">
+                        <div>🌞 6 Hours</div>
+                        <div>📸 250+ Photos</div>
+                        <div>🎬 Love Story</div>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item" style="background: linear-gradient(135deg, #4ecdc4, #44bd87);">
+                <div class="portfolio-overlay">
+                    <div class="portfolio-title">⛰️ Mountain Adventure</div>
+                    <div class="portfolio-price">₹65,000</div>
+                    <p>Destination Shoot | Drone Shots | Nature Love Story</p>
+                    <div class="portfolio-stats">
+                        <div>🏔️ 2 Days</div>
+                        <div>🚁 Drone</div>
+                        <div>📹 4K Video</div>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item" style="background: linear-gradient(135deg, #ff9ff3, #ff6b9d);">
+                <div class="portfolio-overlay">
+                    <div class="portfolio-title">💒 Traditional Wedding</div>
+                    <div class="portfolio-price">₹1,20,000</div>
+                    <p>Mehendi + Wedding | Full Gujarati Coverage</p>
+                    <div class="portfolio-stats">
+                        <div>👰‍♀️ 2 Days</div>
+                        <div>📸 1000+ Photos</div>
+                        <div>🎥 Full Film</div>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                <div class="portfolio-overlay">
+                    <div class="portfolio-title">💕 Intimate Couple Shoot</div>
+                    <div class="portfolio-price">₹35,000</div>
+                    <p>Private Moments | Natural Poses | Quick Delivery</p>
+                    <div class="portfolio-stats">
+                        <div>💑 4 Hours</div>
+                        <div>📸 180 Photos</div>
+                        <div>⚡ 5 Days Edit</div>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                <div class="portfolio-overlay">
+                    <div class="portfolio-title">🎞️ 3-Min Highlight Reel</div>
+                    <div class="portfolio-price">₹25,000</div>
+                    <p>Emotional Music Video | Fast Turnaround</p>
+                    <div class="portfolio-stats">
+                        <div>🎵 3 Min Film</div>
+                        <div>⚡ 7 Days</div>
+                        <div>🔥 Viral Ready</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Contact -->
+    <section id="contact" style="padding: 80px 5%; text-align: center; background: rgba(0,0,0,0.8); color: white;">
+        <h2 style="font-size: 3.5rem; margin-bottom: 2rem;">📲 Ready to Book?</h2>
+        <div style="font-size: 2rem; margin-bottom: 3rem;">
+            <strong>Auracinematics - Nilesh Garasiya</strong><br>
+            <a href="tel:9511558630" style="color: #25D366; font-size: 2.5rem;">📞 9511558630</a>
+        </div>
+        <a href="https://wa.me/919511558630?text=Hi%20Auracinematics%2C%20website%20se%20aaya%20hu!%20Package%20details%20bhejo" 
+           style="display: inline-block; padding: 2rem 4rem; background: linear-gradient(45deg, #25D366, #128C7E); color: white; text-decoration: none; border-radius: 50px; font-size: 1.8rem; font-weight: 800; box-shadow: 0 20px 50px rgba(37,211,102,0.4);" target="_blank">
+            💬 WhatsApp Chat Karo
+        </a>
+    </section>
+
+    <script>
+        // Mobile hamburger
+        document.querySelector('.hamburger').addEventListener('click', () => {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', e => {
+                e.preventDefault();
+                document.querySelector(link.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        // Instagram logo click
+        document.querySelector('.logo-container').addEventListener('click', () => {
+            window.open('https://www.instagram.com/aura_cinematics__?igsh=MTU0eHFjc2R4eXltdA==', '_blank');
+        });
+    </script>
+</body>
+</html>
